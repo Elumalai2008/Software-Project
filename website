@@ -1,0 +1,16 @@
+<html>
+    <head>
+        <Title>WEBSITE</Title>
+    </head>
+    <center><h1><b>LOGIN PAGE</b></h1>
+        <br><br>
+            <label for="uname">USERNAME :</label>
+            <input type="text" id="uname" name="uname" placeholder="Enter Username or Email"><br><br>
+            <label for="pwd">PASSWORD :</label>
+            <input type="password" id="pwd" name="pwd" placeholder="Enter Password"><br><br>
+    <center><label for="button"></label>
+            <input type="submit" id="button" name="button" value="submit"></center>
+            <a href="https://www.rmkec.ac.in/2023/">submit</a>
+    
+    </center>
+</html>
